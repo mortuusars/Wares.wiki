@@ -1,6 +1,6 @@
 Welcome to the Wares wiki!
 
-Basic concepts:
+## Basic concepts:
 
 [Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Delivery-Agreement) - A **contract** that describes a trade deal.
 
