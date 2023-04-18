@@ -1,4 +1,6 @@
-Welcome to the Wares wiki!
+[WIP] [WIP] [WIP] [WIP] [WIP] 
+
+Welcome to the Wares wiki! 
 
 ## Basic concepts:
 
