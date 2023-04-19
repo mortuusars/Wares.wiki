@@ -1,1 +1,30 @@
-asd
+## **Agreement is static, realized contract. If you need to randomly define deals - see [Sealed Agreement](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement)**
+
+#### **Agreements** is an essential part of deliveries. They describe in full detail what items will be traded for what, how many deliveries there can be, and how many time you have for delivering all packages.
+
+**Agreement** data is stored in **NBT** of a **Delivery Agreement** item. You can see **example** by using an in-game command `/wares give agreementExample`
+
+If you know java, I think it shouldn't be hard to understand how everything works from the code. 
+Relevant class: `wares.data.agreement.Agreement`
+
+If not - I'll try to explain here as best as i can:
+
+## Agreement Structure:
+
+- **_id_** - _string_ - Used to detect specific agreements in quests, for example.
+- **_buyerName_** - _component_ - Displayed with the message and on seal mouse over. Supports styling. 
+- **_buyerAddress_** - _component_ - Displayed with the message and on seal mouse over. Supports styling. 
+- **_title_** - _component_ - Displayed in the very center of an Agreement. Supports styling. 
+- **_message_** - _component_ - Displayed in the very center of an Agreement. Supports styling. 
+- **_[seal](https://github.com/mortuusars/Wares/wiki/Seal)_** - _string_ - Seal name that will be used.
+- **_requestedItems_** - list of ItemStack - Items that you'll need to deliver.
+- **_paymentItems_** - list of ItemStack - Items that you'll receive.
+- **_ordered_** - Total number of deliveries. **0 means infinite** (cannot be completed). 
+- **_delivered_** - How many packages were delivered. When _delivered_ reaches _ordered_ - agreement is considered complete.
+- **_experience_** - Points of experience that will be dropped when last package is delivered and agreement is completed.
+- **_deliveryTime_** - Time in ticks for one delivery. Overrides value set in config.
+- **_expireTimestamp_** - Level time in ticks after which agreement will expire. By default it will never expire. _Default: -1_
+
+All elements are optional. But at least one of the lists of items should be provided for deliveries.
+If only **_requestedItems_** is defined and no payment - Items will be consumed without payment.
+Otherwise, if only payment is defined - you'll be receiving items for free.
