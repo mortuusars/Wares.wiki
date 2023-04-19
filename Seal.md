@@ -1,5 +1,3 @@
-## Seal
-
 **Seals** are used on the **Sealed Delivery Agreements** and regular **Delivery Agreements** as a piece of decoration.
 But they can also be used to expand the lore of your pack.
 
