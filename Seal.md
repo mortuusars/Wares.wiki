@@ -13,14 +13,15 @@ To create a new seal, you'll need to create a resource pack and add texture(s) t
 
 ---
 
-#### Seal texture consists of 4 elements:
+#### Seal texture consists of 4 elements, 48x48px each:
 - Shadow
 - String
 - Base
 - Logo
 
-![Seal](https://github.com/mortuusars/Wares/blob/master/src/main/resources/assets/wares/textures/gui/seal/default.png?raw=true)
+<img src="https://i.imgur.com/ipkIWS7.png" width="350"/>
 
-This structure is used to add the depth effect to the **Sealed Delivery Agreement** inspect screen. Regular **Delivery Agreement** just renders them stacked on top of another.
+Elements are stacked on top of each other to form a seal. 
+This structure is used to add the depth effect to the **Sealed Delivery Agreement** inspect screen. Regular **Delivery Agreement** just combines them (Shadow is cut off to not extend beyond the paper).
 
 But this exact structure is not required, of course. Feel free to experiment as you need.
