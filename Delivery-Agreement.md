@@ -1,6 +1,12 @@
-## **Agreement is static, realized contract. If you need to randomly define deals - see [Sealed Agreement](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement)**
+### **Agreement is static, realized contract. If you need to randomly define deals - see [Sealed Agreement](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement)**
 
-#### **Agreements** is an essential part of deliveries. They describe in full detail what items will be traded for what, how many deliveries there can be, and how many time you have for delivering all packages.
+<br>
+
+## Basics
+**Agreements** is an essential part of deliveries. They describe in full detail what items will be traded for what, how many deliveries there can be, and how many time you have for delivering all packages.
+<br>
+
+## Agreement Structure:
 
 **Agreement** data is stored in **NBT** of a **Delivery Agreement** item. You can see **example** by using an in-game command `/wares give agreementExample`
 
@@ -8,8 +14,6 @@ If you know java, I think it shouldn't be hard to understand how everything work
 Relevant class: `wares.data.agreement.Agreement`
 
 If not - I'll try to explain here as best as i can:
-
-## Agreement Structure:
 
 - **_id_** - _string_ - Used to detect specific agreements in quests, for example.
 - **_buyerName_** - _component_ - Displayed with the message and on seal mouse over. Supports styling. 
