@@ -1,13 +1,18 @@
 Sealed Agreement allows to randomize some of the elements of an agreement.
 When opened - it is finalized in the regular Delivery Agreement.
 
+
+
 ### Structure:
 
+Agreement data is stored in NBT of a Sealed Delivery Agreement item. You can see example by using an in-game command /wares give sealedAgreementExample <br>
+Relevant class: `wares.data.agreement.SealedAgreement`
+
 - **_id_** - _string_ - Transfered as is.
-- **_buyerName_** - _[TextProvider](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#text-provider)_ - Randomly chooses a component.
-- **_buyerAddress_** - _textProvider_ - Same as above.
-- **_title_** - _textProvider_ - Same as above.
-- **_message_** - _textProvider_ - Same as above.
+- **_buyerName_** - _either [Component] or [List of WeightedComponent]_.
+- **_buyerAddress_** - _either [Component] or [List of WeightedComponent]_.
+- **_title_** - _either [Component] or [List of WeightedComponent]_.
+- **_message_** - _either [Component] or [List of WeightedComponent]_.
 - **_[seal](https://github.com/mortuusars/Wares/wiki/Seal)_** - _string_ - Transfered as is.
 - **_sealTooltip_** - _component_ - Text shown on seal mouse over. Not transfered.
 - **_backsideMessage_** - _component_ - Text shown on the back of a letter (In the inspect screen). Not transfered.
@@ -24,10 +29,13 @@ _expiresInSeconds_ - Is relative to when the player opens the Sealed Agreement. 
 As with the regular Agreement - all elements are optional and will have their default values if omitted.
 
 
-## Text Provider
+# Text Provider
+Allows for randomization of agreement components.
 
 
-## Stepped Int
+
+
+# Stepped Int
 Simple integer provider that allows snapping to nearest step value. 
 
 When sealed agreement is finalized into a regular agreement - value from a SteppedInt will be chosen at random (within min-max bounds) and rounded up to a step, but not larger than a max value.
