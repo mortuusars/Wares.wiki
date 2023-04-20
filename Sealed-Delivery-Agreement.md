@@ -29,12 +29,6 @@ _expiresInSeconds_ - Is relative to when the player opens the Sealed Agreement. 
 As with the regular Agreement - all elements are optional and will have their default values if omitted.
 
 
-# Text Provider
-Allows for randomization of agreement components.
-
-
-
-
 # Stepped Int
 Simple integer provider that allows snapping to nearest step value. 
 
