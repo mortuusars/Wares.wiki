@@ -6,10 +6,9 @@
 **Agreements** is an essential part of deliveries. They describe in full detail what items will be traded for what, how many deliveries there can be, and how many time you have for delivering all packages.
 <br>
 
-## Agreement Structure:
+## Structure
 
-**Agreement** data is stored in **NBT** of a **Delivery Agreement** item. You can see **example** by using an in-game command `/wares give agreementExample`
-
+**Agreement** data is stored in **NBT** of a **Delivery Agreement** item. You can see **example** by using an in-game command `/wares give agreementExample`<br>
 If you know java, I think it shouldn't be hard to understand how everything works from the code. 
 Relevant class: `wares.data.agreement.Agreement`
 
