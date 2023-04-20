@@ -13,7 +13,7 @@
 If you know java, I think it shouldn't be hard to understand how everything works from the code. 
 Relevant class: `wares.data.agreement.Agreement`
 
-If not - I'll try to explain here as best as i can:
+If not - here is the list of elements:
 
 - **_id_** - _string_ - Used to detect specific agreements in quests, for example.
 - **_buyerName_** - _component_ - Displayed with the message and on seal mouse over. Supports styling. 
