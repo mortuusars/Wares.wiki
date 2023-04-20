@@ -1,4 +1,4 @@
-### [Home](https://github.com/mortuusars/Wares/wiki)
+### [🏠Home](https://github.com/mortuusars/Wares/wiki)
 
 Base:<br>
 **[Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Delivery-Agreement)**<br>
