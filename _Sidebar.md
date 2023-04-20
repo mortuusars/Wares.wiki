@@ -1,3 +1,4 @@
-Base:
-- [Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Delivery-Agreement)
-- [Sealed Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement)
+## [Home](https://github.com/mortuusars/Wares/wiki)
+
+### [Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Delivery-Agreement)
+### [Sealed Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement)
