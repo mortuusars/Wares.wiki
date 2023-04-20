@@ -1,5 +1,5 @@
 Sealed Agreement allows to randomize some of the elements of an agreement.
-When opened - it is finalized in the regular Delivery Agreement.
+When opened - it is finalized to the regular Delivery Agreement.
 
 
 
