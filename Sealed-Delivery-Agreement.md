@@ -4,7 +4,7 @@ When opened - it is finalized in the regular Delivery Agreement.
 ### Structure:
 
 - **_id_** - _string_ - Transfered as is.
-- **_buyerName_** - _textProvider_ - Randomly chooses a component.
+- **_buyerName_** - _[TextProvider](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#text-provider)_ - Randomly chooses a component.
 - **_buyerAddress_** - _textProvider_ - Same as above.
 - **_title_** - _textProvider_ - Same as above.
 - **_message_** - _textProvider_ - Same as above.
