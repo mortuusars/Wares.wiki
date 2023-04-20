@@ -22,3 +22,7 @@ When opened - it is finalized in the regular Delivery Agreement.
 _expiresInSeconds_ - Is relative to when the player opens the Sealed Agreement. When opened - this time is multiplied by 20 (ticks) and combined with **current game time** to create an **_expireTimestamp_** for the Agreement.
 
 As with the regular Agreement - all elements are optional and will have their default values if omitted.
+
+
+## Text Provider
+
