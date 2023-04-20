@@ -5,7 +5,7 @@ When opened - it is finalized in the regular Delivery Agreement.
 
 ### Structure
 
-Agreement data is stored in NBT of a Sealed Delivery Agreement item. You can see example by using an in-game command /wares give sealedAgreementExample <br>
+Agreement data is stored in NBT of a Sealed Delivery Agreement item. You can see example by using an in-game command `/wares give sealedAgreementExample` <br>
 Relevant class: `wares.data.agreement.SealedAgreement`
 
 - **_id_** - _string_ - Transfered as is.
