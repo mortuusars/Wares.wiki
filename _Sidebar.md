@@ -1,9 +1,9 @@
-### [Home - 🏠](https://github.com/mortuusars/Wares/wiki)
+### [🏠 - Home](https://github.com/mortuusars/Wares/wiki)
 
 Base:<br>
-**[Delivery Agreement - 📄](https://github.com/mortuusars/Wares/wiki/Delivery-Agreement)**<br>
-**[Sealed Delivery Agreement - 📧](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement)**<br>
-**[Package - 📦](https://github.com/mortuusars/Wares/wiki/Package)**
+**[📄 - Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Delivery-Agreement)**<br>
+**[📧 - Sealed Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement)**<br>
+**[📦 - Package](https://github.com/mortuusars/Wares/wiki/Package)**
 
 Elements:<br>
 **[Seal](https://github.com/mortuusars/Wares/wiki/Seal)**<br>
