@@ -36,9 +36,22 @@ Otherwise, if `requestedItems` is set to `id:"minecraft:air"` - you'll be receiv
 #### Example:
 `/give @s wares:delivery_agreement{title:'{"text":"A Great Deal"}',requestedItems:[{id:"minecraft:stick",Count:2}],paymentItems:[{id:"minecraft:emerald",Count:1}],ordered:10}`
 
---- 
+---
+
+### Requested Item
+Requested Item is defined exactly like vanilla item stacks - but with two differences: you can set them to an item tag (in additon to item id) and Count is not required for deserialization. NBT of an item can also be added - same as with ItemStacks.
+
+### Examples:
+
+`...requestedItems:[{id:"minecraft:emerald"}]...` - 1 Emerald<br>
+`{id:"minecraft:emerald", Count: 4}` - 4 Emeralds<br>
+`{id:"minecraft:emerald", Count: 4, display:{Name:'{"translate":"item.minecraft.diamond"}'}}` - 4 "Diamonds"<br>
+`{id:"#minecraft:logs", Count: 4}` - 4 Logs of any kind _- note the `#` symbol in a tag definition_<br>
+<br><br>
+For Sealed Delivery Agreement's `requested` see [Sealed Requested Item](https://github.com/mortuusars/Wares/wiki/Sealed-Requested-Item).
+
+---
 
 ###### expireTimestamp
 Timestamp is relative to the world creation. It is possible that by the time player finds your agreement - it will already be expired.<br>
 If you want to create agreements that expire relative to the time player opens it at - use [Sealed Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement).
-
