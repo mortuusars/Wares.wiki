@@ -14,18 +14,18 @@ Relevant class: `wares.data.agreement.Agreement`
 
 If not - here is the list of elements:
 
-- **_id_** - _string_ - Used to detect specific agreements in quests, for example.
-- **_buyerName_** - _component_ - Displayed with the message and on seal mouse over. Supports styling. 
-- **_buyerAddress_** - _component_ - Displayed with the message and on seal mouse over. Supports styling. 
-- **_title_** - _component_ - Displayed in the very center of an Agreement. Supports styling. 
-- **_message_** - _component_ - Displayed in the very center of an Agreement. Supports styling. 
-- **_[seal](https://github.com/mortuusars/Wares/wiki/Seal)_** - _string_ - Seal name that will be used.
+- **_id_** - _string_ - Used to detect specific agreements in quests, for example. _Default: empty string_
+- **_buyerName_** - _component_ - Displayed with the message and on seal mouse over. Supports styling. _Default: empty component_
+- **_buyerAddress_** - _component_ - Displayed with the message and on seal mouse over. Supports styling. _Default: empty component_
+- **_title_** - _component_ - Displayed in the very center of an Agreement. Supports styling. _Default: empty component_
+- **_message_** - _component_ - Displayed in the very center of an Agreement. Supports styling. _Default: empty component_
+- **_[seal](https://github.com/mortuusars/Wares/wiki/Seal)_** - _string_ - Seal name that will be used. _Default: "default"_
 - **_requestedItems_** - list of ItemStack - Items that you'll need to deliver.
 - **_paymentItems_** - list of ItemStack - Items that you'll receive.
-- **_ordered_** - Total number of deliveries. **0 means infinite** (cannot be completed). 
-- **_delivered_** - How many packages were delivered. When _delivered_ reaches _ordered_ - agreement is considered complete.
-- **_experience_** - Points of experience that will be dropped when last package is delivered and agreement is completed.
-- **_deliveryTime_** - Time in ticks for one delivery. Overrides value set in config.
+- **_ordered_** - Total number of deliveries. **0 means infinite** (cannot be completed). _Default: 0_
+- **_delivered_** - How many packages were delivered. When _delivered_ reaches _ordered_ - agreement is considered complete. _Default: 0_
+- **_experience_** - Points of experience that will be dropped when last package is delivered and agreement is completed. _Default: 0_
+- **_deliveryTime_** - Time in ticks for one delivery. Overrides value set in config. _Default: 0 (Will use value from config)_
 - **_expireTimestamp_**[*](#expiretimestamp) - Level time in ticks at which agreement will expire. By default it will never expire. _Default: -1_
 
 All elements are optional. But at least one of the lists of items should be provided for deliveries.
