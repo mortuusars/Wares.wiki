@@ -7,3 +7,5 @@ Base:<br>
 
 Elements:<br>
 **[Seal](https://github.com/mortuusars/Wares/wiki/Seal)**<br>
+
+For 1.0.2 and below:<br>
