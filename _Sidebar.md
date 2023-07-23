@@ -8,6 +8,8 @@ Base:<br>
 Elements:<br>
 **[Seal](https://github.com/mortuusars/Wares/wiki/Seal)**<br>
 
+---
+
 For 1.0.2 and below:<br>
 **[Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Delivery-Agreement-%E2%80%90-1.0.2-and-below)**<br>
 **[Sealed Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement-%E2%80%90-1.0.2-and-below)**
