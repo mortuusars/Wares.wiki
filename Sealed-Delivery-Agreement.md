@@ -26,7 +26,7 @@ Relevant class: `wares.data.agreement.SealedAgreement`
 #### Note:
 _expiresInSeconds_ - Is relative to when the player opens the Sealed Agreement. When opened - this time is multiplied by 20 (ticks) and combined with **current game time** to create an **_expireTimestamp_** for the Agreement.
 
-As with the regular Agreement - all elements are optional and will have their default values if omitted.
+As with the regular Agreement - all elements except `requested` and `payment` are optional and will have their default values if omitted.
 
 ### Example:
 `/give @s wares:sealed_delivery_agreement{title:'{"text":"A Great Deal"}',requested:[{id:"minecraft:stick",Count:{min:4,max:16,step:4}}],payment:[{id:"minecraft:emerald",Count:1}],ordered:10}`
