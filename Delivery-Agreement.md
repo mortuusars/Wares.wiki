@@ -48,7 +48,7 @@ Requested Item is defined exactly like vanilla item stacks - but with two differ
 `{id:"minecraft:emerald", Count: 4, display:{Name:'{"translate":"item.minecraft.diamond"}'}}` - 4 "Diamonds"<br>
 `{id:"#minecraft:logs", Count: 4}` - 4 Logs of any kind _- note the `#` symbol in a tag definition_<br>
 <br><br>
-For Sealed Delivery Agreement's `requested` see [Sealed Requested Item](https://github.com/mortuusars/Wares/wiki/Sealed-Requested-Item).
+For Sealed Delivery Agreement's `requested` see [Sealed Requested Item](hhttps://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#sealed-requested-item).
 
 ---
 
