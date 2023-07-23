@@ -21,7 +21,7 @@ If not - here is the list of elements:
 - **_title_** - _component_ - Displayed in the very center of an Agreement. Supports styling. _Default: empty component_
 - **_message_** - _component_ - Displayed in the very center of an Agreement. Supports styling. _Default: empty component_
 - **_[seal](https://github.com/mortuusars/Wares/wiki/Seal)_** - _string_ - Seal name that will be used. _Default: "default"_
-- **_requestedItems_** - list of [RequestedItem](https://github.com/mortuusars/Wares/wiki/RequestedItem) - Items that you'll need to deliver.
+- **_requestedItems_** - list of [RequestedItem](https://github.com/mortuusars/Wares/wiki/Requested-Item) - Items that you'll need to deliver.
 - **_paymentItems_** - list of ItemStack - Items that you'll receive.
 - **_ordered_** - Total number of deliveries. **0 means infinite** (cannot be completed). _Default: 0_
 - **_delivered_** - How many packages were delivered. When _delivered_ reaches _ordered_ - agreement is considered complete. _Default: 0_
