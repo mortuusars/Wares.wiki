@@ -1,5 +1,3 @@
-[BAS](#basics)
-
 ### **Agreement is static, realized contract. If you need to randomly define deals - see [Sealed Agreement](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement)**
 
 <br>
@@ -28,12 +26,12 @@ If not - here is the list of elements:
 - **_delivered_** - How many packages were delivered. When _delivered_ reaches _ordered_ - agreement is considered complete.
 - **_experience_** - Points of experience that will be dropped when last package is delivered and agreement is completed.
 - **_deliveryTime_** - Time in ticks for one delivery. Overrides value set in config.
-- **_expireTimestamp_**[*](#*) - Level time in ticks at which agreement will expire. By default it will never expire. _Note: this time is relative to the level creation. It is possible that by the time player finds your agreement - it will already be expired._ _Default: -1_
+- **_expireTimestamp_**[*](#a) - Level time in ticks at which agreement will expire. By default it will never expire. _Note: this time is relative to the level creation. It is possible that by the time player finds your agreement - it will already be expired._ _Default: -1_
 
 All elements are optional. But at least one of the lists of items should be provided for deliveries.
 If only **_requestedItems_** is defined and no payment - Items will be consumed without payment.
 Otherwise, if only payment is defined - you'll be receiving items for free.
 
 --- 
-## * - asdasd
+## a - asdasd
 
