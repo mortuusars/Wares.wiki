@@ -1,3 +1,4 @@
+[bas](#basics)
 ### **Agreement is static, realized contract. If you need to randomly define deals - see [Sealed Agreement](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement)**
 
 <br>
