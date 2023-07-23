@@ -1,7 +1,8 @@
-Packages are created by opening a Cardboard Box, placing items inside and packing it. They will store name of a player who packed it as a 'sender' and will display it on the tooltip.
-Packages can also be used as simple loot-boxes by adding the _packedItems_ tag to the Package NBT.
-
-_packedItems_ can either be a _[LootTable path]_ or _[List of ItemStack]_.
+Packages are created by opening a Cardboard Box, placing items inside and packing it.<br>
+They will store name of a player who packed it as a 'sender' and will display it on the tooltip.
+<br><br>
+Packages can also be used as simple loot-boxes by adding the `packedItems` tag to the Package NBT.<br>
+`packedItems` can either be a _LootTable path_ or _List of ItemStack_.
 
 ### Loot Table example:
 `/give @s wares:package{packedItems:"minecraft:chests/simple_dungeon"}`
