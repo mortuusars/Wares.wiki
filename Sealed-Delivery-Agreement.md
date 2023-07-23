@@ -58,7 +58,7 @@ _step_ is optional. If omitted - it is defaulted to **1**.
 
 # Sealed Requested Item
 
-Sealed Requested Item is mostly the same as [Requested Item](https://github.com/mortuusars/Wares/wiki/Requested-Item) but with one small difference - `Count` can also be defined as a [Stepped Int](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int) in addition to a regular number.
+Sealed Requested Item is mostly the same as [Requested Item](https://github.com/mortuusars/Wares/wiki/Delivery-Agreement#requested-item) but with one small difference - `Count` can also be defined as a [Stepped Int](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int) in addition to a regular number.
 
 ### Examples:
 `{id:"minecraft:emerald", Count:{min:4,max:16,step:4}}` - 4/8/12/16 Emeralds
