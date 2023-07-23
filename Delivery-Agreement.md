@@ -36,6 +36,6 @@ Otherwise, if only payment is defined - you'll be receiving items for free.
 --- 
 
 ###### expireTimestamp
-`expireTimestamp` is relative to the world creation. It is possible that by the time player finds your agreement - it will already be expired.<br>
+Timestamp is relative to the world creation. It is possible that by the time player finds your agreement - it will already be expired.<br>
 If you want to create agreements that expire relative to the time player opens it - use [Sealed Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement).
 
