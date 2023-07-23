@@ -33,9 +33,12 @@ All elements are optional. But at least one of the lists of items should be prov
 If only **_requestedItems_** is defined and no payment - Items will be consumed without payment.
 Otherwise, if only payment is defined - you'll be receiving items for free.
 
+#### Example:
+`/give @s wares:delivery_agreement{title:'{"text":"A Great Deal"}'requestedItems:[{id:"minecraft:stick",Count:2}],paymentItems:[{id:"minecraft:emerald",Count:1}],ordered:10}`
+
 --- 
 
 ###### expireTimestamp
 Timestamp is relative to the world creation. It is possible that by the time player finds your agreement - it will already be expired.<br>
-If you want to create agreements that expire relative to the time player opens it - use [Sealed Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement).
+If you want to create agreements that expire relative to the time player opens it at - use [Sealed Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement).
 
