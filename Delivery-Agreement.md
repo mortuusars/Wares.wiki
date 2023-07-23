@@ -33,7 +33,7 @@ If `paymentItems` is set to `id:"minecraft:air"` - Items will be consumed withou
 Otherwise, if `requestedItems` is set to `id:"minecraft:air"` - you'll be receiving items for free.
 
 #### Example:
-`/give @s wares:delivery_agreement{title:'{"text":"A Great Deal"}'requestedItems:[{id:"minecraft:stick",Count:2}],paymentItems:[{id:"minecraft:emerald",Count:1}],ordered:10}`
+`/give @s wares:delivery_agreement{title:'{"text":"A Great Deal"}',requestedItems:[{id:"minecraft:stick",Count:2}],paymentItems:[{id:"minecraft:emerald",Count:1}],ordered:10}`
 
 --- 
 
