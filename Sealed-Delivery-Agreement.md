@@ -16,7 +16,7 @@ Relevant class: `wares.data.agreement.SealedAgreement`
 - **_[seal](https://github.com/mortuusars/Wares/wiki/Seal)_** - _string_ - Transfered as is.
 - **_sealTooltip_** - _component_ - Text shown on seal mouse over. Not transfered.
 - **_backsideMessage_** - _component_ - Text shown on the back of a letter (In the inspect screen). Not transfered.
-- **_requested_** - _either **[LootTable path]** or **[List of ItemStack]**_ - Gets the list of items from a loot table or just transfers as is if list is provided.
+- **_requested_** - _either **[LootTable path]** or **[List of [Sealed Requested Items]()]**_ - Gets the list of items from a loot table or just transfers as is if list is provided.
 - **_payment_** - _either **[LootTable path]** or **[List of ItemStack]**_ - Gets the list of items from a loot table or just transfers as is if list is provided.
 - **_ordered_** - _[Integer] or [[Stepped Int]](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int)_ - Finalized to a number.
 - **_experience_** - _[Integer] or [[Stepped Int]](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int)_ - Finalized to a number.
@@ -28,6 +28,7 @@ _expiresInSeconds_ - Is relative to when the player opens the Sealed Agreement. 
 
 As with the regular Agreement - all elements are optional and will have their default values if omitted.
 
+---
 
 # Stepped Int
 Simple integer provider that allows snapping to nearest step value. 
@@ -52,3 +53,14 @@ Possible values for the example above would be: [4, 8, 12, 14].
 }
 ```
 _step_ is optional. If omitted - it is defaulted to **1**.
+
+---
+
+# Sealed Requested Item
+
+Sealed Requested Item is mostly the same as [Requested Item](https://github.com/mortuusars/Wares/wiki/Requested-Item) but with one small difference - `Count` can also be defined as a [Stepped Int](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int) in addition to a regular number.
+
+### Examples:
+`{id:"minecraft:emerald", Count:{min:4,max:16,step:4}}` - 4/8/12/16 Emeralds
+<br><br>
+For regular Delivery Agreement's `requestedItems` see [Requested Item](https://github.com/mortuusars/Wares/wiki/Delivery-Agreement#requested-item).
