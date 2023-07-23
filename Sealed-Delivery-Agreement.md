@@ -28,6 +28,9 @@ _expiresInSeconds_ - Is relative to when the player opens the Sealed Agreement. 
 
 As with the regular Agreement - all elements are optional and will have their default values if omitted.
 
+### Example:
+`/give @s wares:sealed_delivery_agreement{title:'{"text":"A Great Deal"}',requested:[{id:"minecraft:stick",Count:{min:4,max:16,step:4}}],payment:[{id:"minecraft:emerald",Count:1}],ordered:10}`
+
 ---
 
 # Stepped Int
