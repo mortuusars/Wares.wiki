@@ -33,5 +33,5 @@ If only **_requestedItems_** is defined and no payment - Items will be consumed 
 Otherwise, if only payment is defined - you'll be receiving items for free.
 
 --- 
-##### * - asdasd
+## * - asdasd
 
