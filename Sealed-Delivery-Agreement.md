@@ -16,7 +16,7 @@ Relevant class: `wares.data.agreement.SealedAgreement`
 - **_[seal](https://github.com/mortuusars/Wares/wiki/Seal)_** - _string_ - Transfered as is.
 - **_sealTooltip_** - _component_ - Text shown on seal mouse over. Not transfered.
 - **_backsideMessage_** - _component_ - Text shown on the back of a letter (In the inspect screen). Not transfered.
-- **_requested_** - _either **[LootTable path]** or **[List of [Sealed Requested Items]()]**_ - Gets the list of items from a loot table or just transfers as is if list is provided.
+- **_requested_** - _either **[LootTable path]** or **[List of [Sealed Requested Items](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#sealed-requested-item)]**_ - Gets the list of items from a loot table or just transfers as is if list is provided.
 - **_payment_** - _either **[LootTable path]** or **[List of ItemStack]**_ - Gets the list of items from a loot table or just transfers as is if list is provided.
 - **_ordered_** - _[Integer] or [[Stepped Int]](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int)_ - Finalized to a number.
 - **_experience_** - _[Integer] or [[Stepped Int]](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int)_ - Finalized to a number.
