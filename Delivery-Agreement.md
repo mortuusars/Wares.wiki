@@ -8,8 +8,9 @@
 
 ## Structure
 
-**Agreement** data is stored in **NBT** of a **Delivery Agreement** item. You can see **example** by using an in-game command `/wares give agreementExample`<br>
-If you know java, I think it shouldn't be hard to understand how everything works from the code. 
+**Agreement** data is stored in **NBT** of a **Delivery Agreement** item. You can see **example** by using an in-game command<br>
+`/wares give agreementExample`<br>
+If you know java, I think it shouldn't be hard to understand how everything works from the code.<br>
 Relevant class: `wares.data.agreement.Agreement`
 
 If not - here is the list of elements:
