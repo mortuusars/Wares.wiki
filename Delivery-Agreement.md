@@ -39,14 +39,23 @@ Otherwise, if `requestedItems` is set to `id:"minecraft:air"` - you'll be receiv
 ---
 
 ### Requested Item
-Requested Item is defined exactly like vanilla item stacks - but with two differences: you can set them to an item tag (in additon to item id) and Count is not required for deserialization. NBT of an item can also be added - same as with ItemStacks.
+Requested Item is defined exactly like vanilla item stacks - but with several differences: you can set them to an item tag (in additon to item id), Count is not required for deserialization and they have additional field - 'TagMatching'.
 
+##### TagMatching
+To control how nbt tag of items are compared - you set TagMatching field to one of the following:
+- _ignore_ - nbt tag does not matter
+- _weak_ - item should have specified nbt tags (can have other)
+- _strong_ - item nbt should be equal to the specified one (can not have other tags. only the ones specified)
+
+This field is optional and by default it is set to '_weak_'.
+<br>
 ### Examples:
 
 `...requestedItems:[{id:"minecraft:emerald"}]...` - 1 Emerald<br>
 `{id:"minecraft:emerald", Count: 4}` - 4 Emeralds<br>
 `{id:"minecraft:emerald", Count: 4, display:{Name:'{"translate":"item.minecraft.diamond"}'}}` - 4 "Diamonds"<br>
 `{id:"#minecraft:logs", Count: 4}` - 4 Logs of any kind _- note the `#` symbol in a tag definition_<br>
+`{id:"minecraft:iron_pickaxe", Count: 1, tag:{"Damage":0}, TagMatching:"strong"}` - accept only undamaged Iron Pickaxes.
 <br><br>
 For Sealed Delivery Agreement's `requested` see [Sealed Requested Item](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#sealed-requested-item).
 
