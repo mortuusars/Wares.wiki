@@ -53,7 +53,7 @@ This field is optional and by default it is set to '_weak_'.
 
 `...requestedItems:[{id:"minecraft:emerald"}]...` - 1 Emerald<br>
 `{id:"minecraft:emerald", Count: 4}` - 4 Emeralds<br>
-`{id:"minecraft:emerald", Count: 4, display:{Name:'{"translate":"item.minecraft.diamond"}'}}` - 4 "Diamonds"<br>
+`{id:"minecraft:emerald", Count: 4, tag:{display:{Name:'{"translate":"item.minecraft.diamond"}'}}}` - 4 "Diamonds"<br>
 `{id:"#minecraft:logs", Count: 4}` - 4 Logs of any kind _- note the `#` symbol in a tag definition_<br>
 `{id:"minecraft:iron_pickaxe", Count: 1, tag:{"Damage":0}, TagMatching:"strong"}` - accept only undamaged Iron Pickaxes.
 <br><br>
