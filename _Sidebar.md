@@ -3,7 +3,8 @@
 Base:<br>
 **[📄 - Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Delivery-Agreement)**<br>
 **[📧 - Sealed Delivery Agreement](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement)**<br>
-**[📦 - Package](https://github.com/mortuusars/Wares/wiki/Package)**
+**[📦 - Package](https://github.com/mortuusars/Wares/wiki/Package)**<br>
+**[🚚 - Delivery Table](https://github.com/mortuusars/Wares/wiki/Delivery-Table)**
 
 Elements:<br>
 **[Seal](https://github.com/mortuusars/Wares/wiki/Seal)**<br>
