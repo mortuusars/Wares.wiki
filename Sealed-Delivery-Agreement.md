@@ -8,20 +8,20 @@ When opened - it is finalized to the regular Delivery Agreement.
 Agreement data is stored in NBT of a Sealed Delivery Agreement item. You can see example by using an in-game command `/wares give sealedAgreementExample` <br>
 Relevant class: `wares.data.agreement.SealedAgreement`
 
-- **_id_** - _string_ - Transfered as is.
-- **_buyerName_** - _either [Component] or [List of WeightedComponent]_.
-- **_buyerAddress_** - _either [Component] or [List of WeightedComponent]_.
-- **_title_** - _either [Component] or [List of WeightedComponent]_.
-- **_message_** - _either [Component] or [List of WeightedComponent]_.
-- **_[seal](https://github.com/mortuusars/Wares/wiki/Seal)_** - _string_ - Transfered as is.
-- **_sealTooltip_** - _component_ - Text shown on seal mouse over. Not transfered.
-- **_backsideMessage_** - _component_ - Text shown on the back of a letter (In the inspect screen). Not transfered.
-- **_requested_** - _either **[LootTable path]** or **[List of [Sealed Requested Items](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#sealed-requested-item)]**_ - Gets the list of items from a loot table or just transfers as is if list is provided.
-- **_payment_** - _either **[LootTable path]** or **[List of ItemStack]**_ - Gets the list of items from a loot table or just transfers as is if list is provided.
-- **_ordered_** - _[Integer] or [[Stepped Int]](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int)_ - Finalized to a number.
-- **_experience_** - _[Integer] or [[Stepped Int]](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int)_ - Finalized to a number.
-- **_deliveryTime_** - _[Integer] or [[Stepped Int]](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int)_ - Finalized to a number.
-- **_expiresInSeconds_** - _[Integer] or [[Stepped Int]](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int)_ - Finalized to a number.
+- `id` - _string_ - Transfered as is.
+- `buyerName` - _either [Component] or [List of WeightedComponent]_.
+- `buyerAddress` - _either [Component] or [List of WeightedComponent]_.
+- `title` - _either [Component] or [List of WeightedComponent]_.
+- `message` - _either [Component] or [List of WeightedComponent]_.
+- [`seal`](https://github.com/mortuusars/Wares/wiki/Seal) - _string_ - Transfered as is.
+- `sealTooltip` - _component_ - Text shown on seal mouse over. Not transfered.
+- `backsideMessage` - _component_ - Text shown on the back of a letter (In the inspect screen). Not transfered.
+- `requested` - _either **[LootTable path]** or **[List of [Sealed Requested Items](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#sealed-requested-item)]**_ - Gets the list of items from a loot table or just transfers as is if list is provided.
+- `payment` - _either **[LootTable path]** or **[List of ItemStack]**_ - Gets the list of items from a loot table or just transfers as is if list is provided.
+- `ordered` - _[Integer] or [[Stepped Int]](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int)_ - Finalized to a number.
+- `experience` - _[Integer] or [[Stepped Int]](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int)_ - Finalized to a number.
+- `deliveryTime` - _[Integer] or [[Stepped Int]](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int)_ - Finalized to a number.
+- `expiresInSeconds` - _[Integer] or [[Stepped Int]](https://github.com/mortuusars/Wares/wiki/Sealed-Delivery-Agreement#stepped-int)_ - Finalized to a number.
 
 #### Note:
 _expiresInSeconds_ - Is relative to when the player opens the Sealed Agreement. When opened - this time is multiplied by 20 (ticks) and combined with **current game time** to create an **_expireTimestamp_** for the Agreement.
