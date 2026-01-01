@@ -3,7 +3,7 @@
 <br>
 
 ## Basics
-**Agreements** is an essential part of deliveries. They describe in full detail what items will be traded for what, how many deliveries there can be, and how many time you have for delivering all packages.
+**Agreements** is an essential part of deliveries. They describe in full detail what items will be traded for what, how many deliveries there can be, and how much time you have for delivering all packages.
 <br>
 
 ## Structure
